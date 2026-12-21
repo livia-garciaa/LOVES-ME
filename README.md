@@ -21,7 +21,7 @@ Você pode abrir o `index.html` diretamente no navegador ou usar uma extensão d
 
 - `index.html` — estrutura da página e elementos do jogo.
 - `style.css` — aparência, cenário, flor e animações.
-- `script.js` — pétalas, frases, sons, corações e reinício.
+- `script.js` — pétalas, frases, sons, corações e reinício. O botão de som controla a música e os efeitos.
 - `assets/audio/` — música e efeitos sonoros usados pelo jogo.
 - `assets/images/` — imagem de apoio mantida no projeto.
 - `LICENSE` — licença do código-fonte.

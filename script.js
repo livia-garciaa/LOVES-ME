@@ -11,11 +11,13 @@ const musica = $('#music');
 const frasePetala = $('#petalPhrase');
 const botaoSom = $('#sound');
 const telaFinal = $('#ending');
+const efeitosSonoros = ['pick', 'pop', 'chime'].map((id) => $(`#${id}`));
 
 // Estado atual da partida.
 let petalasRetiradas = 0;
 let jogoIniciado = false;
 let somLigado = true;
+let temporizadoresFinais = [];
 
 const frasesPetalas = ['Me ama…', 'Não me ama…'];
 
@@ -98,6 +100,20 @@ function tocarSom(id, volume = 1) {
     }
 }
 
+function limparTemporizadoresFinais() {
+    temporizadoresFinais.forEach((timerId) => clearTimeout(timerId));
+    temporizadoresFinais = [];
+}
+
+function pararEfeitosSonoros() {
+    efeitosSonoros.forEach((audio) => {
+        if (!audio) return;
+
+        audio.pause();
+        audio.currentTime = 0;
+    });
+}
+
 function iniciarJogo() {
     if (jogoIniciado) return;
 
@@ -146,14 +162,20 @@ function retirarPetala(petala) {
     statusJogo.textContent = '';
     frasePetala.classList.remove('show');
 
-    setTimeout(() => {
+    limparTemporizadoresFinais();
+
+    const inicioDoFinal = setTimeout(() => {
         tocarSom('chime', 0.8);
         fazerCoracoesFlutuarem();
 
-        setTimeout(() => {
+        const exibicaoDoFinal = setTimeout(() => {
             telaFinal.classList.add('show');
         }, 2350);
+
+        temporizadoresFinais.push(exibicaoDoFinal);
     }, 220);
+
+    temporizadoresFinais.push(inicioDoFinal);
 }
 
 // Faz os corações subirem a partir do centro da flor.
@@ -184,6 +206,9 @@ function fazerCoracoesFlutuarem() {
 
 // Volta a flor ao estado inicial.
 function reiniciarJogo() {
+    limparTemporizadoresFinais();
+    pararEfeitosSonoros();
+
     petalasRetiradas = 0;
     jogoIniciado = false;
 
@@ -216,6 +241,11 @@ $('#again').addEventListener('click', reiniciarJogo);
 
 // Atalhos: espaço retira a próxima pétala e R reinicia o jogo.
 document.addEventListener('keydown', (evento) => {
+    const alvo = evento.target instanceof Element ? evento.target : null;
+    const estaEmControle = alvo?.closest('button, a, input, textarea, select, [contenteditable="true"]');
+
+    if (estaEmControle || evento.repeat) return;
+
     if (evento.code === 'Space') {
         evento.preventDefault();
         const proximaPetala = petalas.find((petala) => !petala.classList.contains('removed'));
@@ -238,6 +268,7 @@ botaoSom.addEventListener('click', () => {
 
     if (!somLigado) {
         musica.pause();
+        pararEfeitosSonoros();
         return;
     }
 
