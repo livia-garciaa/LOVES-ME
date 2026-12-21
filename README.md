@@ -41,7 +41,8 @@ O projeto está publicado em [https://livia-garciaa.github.io/LOVES-ME/](https:/
 - `index.html` — estrutura da página e elementos do jogo.
 - `style.css` — aparência, cenário, flor e animações.
 - `script.js` — pétalas, frases, sons, corações e reinício. O botão de som controla a música e os efeitos.
-- `assets/audio/` — música e efeitos sonoros usados pelo jogo.
+- `assets/audio/` — música e efeitos sonoros originais, criados por síntese.
+- `ferramentas/gerar-audio.py` — recria as quatro faixas, sem dependências externas.
 - `assets/images/` — imagem de apoio mantida no projeto.
 - `LICENSE` — licença do código-fonte.
 - `NOTICE.md` — observações sobre os recursos de mídia.
@@ -49,7 +50,7 @@ O projeto está publicado em [https://livia-garciaa.github.io/LOVES-ME/](https:/
 
 ## Créditos e licença
 
-O código-fonte está disponibilizado sob a licença MIT, conforme o arquivo `LICENSE`. Essa licença não concede automaticamente direitos sobre músicas, efeitos sonoros, imagens, fontes ou outros materiais de terceiros. Consulte o `NOTICE.md` e confirme as permissões dos arquivos de mídia antes de publicar o repositório publicamente.
+O código-fonte está disponibilizado sob a licença MIT, conforme o arquivo `LICENSE`. Essa licença não concede automaticamente direitos sobre músicas, efeitos sonoros, imagens, fontes ou outros materiais de terceiros. Consulte [NOTICE.md](NOTICE.md) para conhecer a origem dos quatro novos áudios e o escopo da licença.
 
 ---
 
