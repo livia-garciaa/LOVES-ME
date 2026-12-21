@@ -1,23 +1,42 @@
-# Loves Me — LIMEN
+<div align="center">
 
-Uma pequena experiência interativa sobre sentimentos: uma flor, doze pétalas e uma pergunta.
+<a href="https://github.com/livia-garciaa"><img src="https://raw.githubusercontent.com/livia-garciaa/livia-garciaa/main/limen-banner.png" width="560" alt="LIMEN · Lab Criativo"></a>
 
-O projeto foi feito com HTML, CSS e JavaScript, sem frameworks ou dependências de instalação.
+# ✦ LOVES ME ✦
+
+Uma pequena experiência sobre sentimentos: uma flor, doze pétalas e uma pergunta.
+
+**LIMEN · Lab Criativo** &nbsp;·&nbsp; Experiência interativa &nbsp;·&nbsp; 2026
+
+[**✧ Acessar o projeto**](https://livia-garciaa.github.io/LOVES-ME/) &nbsp;·&nbsp; [**Ver código-fonte**](https://github.com/livia-garciaa/LOVES-ME/tree/main) &nbsp;·&nbsp; [**Baixar ZIP**](https://github.com/livia-garciaa/LOVES-ME/archive/refs/heads/main.zip)
+
+<a href="https://livia-garciaa.github.io/LOVES-ME/docs/apresentacao/demonstracao.mp4"><img src="docs/apresentacao/preview.jpg" width="850" alt="A flor interativa"></a>
+
+[▶ Assistir à demonstração (8 s)](https://livia-garciaa.github.io/LOVES-ME/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
+
+<sub>Captura do projeto em execução · Demonstração sem áudio</sub>
+
+</div>
+
+<details>
+<summary>✧ Mais imagens do projeto</summary>
+<br>
+<table align="center">
+<tr><td align="center"><img src="docs/apresentacao/florescimento.jpg" alt="Florescimento" width="420"><br><sub>Florescimento</sub></td></tr>
+</table>
+</details>
+
+---
 
 ## Ver o projeto
 
 Você pode abrir o `index.html` diretamente no navegador ou usar uma extensão de pré-visualização no VS Code. Para editar e acompanhar as mudanças, abra esta pasta no VS Code e inicie a prévia pelo `index.html`.
 
-## Publicar com GitHub Pages
+## GitHub Pages
 
-1. Crie um repositório no GitHub.
-2. Extraia esta pasta e envie **o conteúdo que está dentro de `LIMEN-Loves-Me`** para a raiz do repositório. O arquivo `index.html` precisa ficar visível na primeira página do repositório, e não dentro de outra pasta.
-3. No repositório, abra **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/(root)`, depois salve.
-6. Aguarde a publicação e acesse o endereço indicado na própria página do GitHub Pages.
+O projeto está publicado em [https://livia-garciaa.github.io/LOVES-ME/](https://livia-garciaa.github.io/LOVES-ME/), pela branch `main` e pasta raiz. Não é necessária uma etapa de build.
 
-## Estrutura
+## ✧ Estrutura do projeto
 
 - `index.html` — estrutura da página e elementos do jogo.
 - `style.css` — aparência, cenário, flor e animações.
@@ -26,6 +45,7 @@ Você pode abrir o `index.html` diretamente no navegador ou usar uma extensão d
 - `assets/images/` — imagem de apoio mantida no projeto.
 - `LICENSE` — licença do código-fonte.
 - `NOTICE.md` — observações sobre os recursos de mídia.
+- `docs/apresentacao/` — imagens e vídeo de apresentação.
 
 ## Créditos e licença
 
